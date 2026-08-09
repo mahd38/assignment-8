@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<center><h1>my car website</h1> </center>
+<center><h1>sport car</h1></center>                                                                    
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHVyb1aBwW0cL5bV2o4hY9bWXgzz_QvXxzbw1c_mQamw&s=10" alt="">   
+<style>
+h1{
+background-color: skyblue;
+background-position: 0cqh;
+width: 10%;
+height: 100%;
+
+
+
+}
+h2{
+background-color: blue;
+background-position: 0cqb;
+width: 20%;
+scroll-snap-type: initial;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveXotic | Premium Car Dealership</title>
+    <style>
+        /* --- RESET & VARIABLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        :root {
+            --primary: #ff3e3e;
+            --dark: #111116;
+            --light: #f4f4f7;
+            --text-dark: #222;
+            --text-light: #fff;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* --- NAVIGATION --- */
+        header {
+            background-color: var(--dark);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #222;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+        .logo {
+            color: var(--text-light);
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .logo span {
+            color: var(--primary);
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+        .nav-links a {
+            color: #ccc;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://unsplash.com') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 20px;
+        }
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #ddd;
+        }
+        .btn {
+            background-color: var(--primary);
+            color: var(--text-light);
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background 0.3s;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #cc2a2a;
+        }
+
+        /* --- SECTIONS --- */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            position: relative;
+            text-transform: uppercase;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--primary);
+            margin: 10px auto 0;
+        }
+
+        /* --- CAR INVENTORY GRID --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .card-body {
+            padding: 20px;
+        }
+        .card-title {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+        .card-price {
+            color: var(--primary);
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .card-specs {
+            display: flex;
+            justify-content: space-between;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #3235df;
+            padding-top: 15px;
+        }
+
+        /* --- CONTACT FORM --- */
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ff0fcb;
+            border-radius: 4px;
+            outline: none;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--primary);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--dark);
+            color: #5900ff;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+            border-top: 1px solid #ffae00;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="nav-container">
+            <div class="logo">Drive<span>Xotic</span></div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO INTRODUCTION -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Find Your Dream Drive</h1>
+            <p>Explore the finest collection of premium luxury and sports vehicles.</p>
+            <a href="#inventory" class="btn">View Inventory</a>
+        </div>
+    </div>
+
+    <!-- CAR INVENTORY SECTION -->
+    <section id="inventory">
+        <h2 class="section-title">Featured Vehicles</h2>
+        <div class="grid">
+            
+            <!-- Car Card 1 -->
+            <div class="card">
+                <img src="https://unsplash.com" alt="BMW" class="card-img">
+                <div class="card-body">
+                    <h3 class="card-title">BMW M4 Coupe</h3>
+                    <div class="card-price">$78,000</div>
+                    <div class="card-specs">
+                        <span>3.0L Twin-Turbo</span>
+                        <span>Automatic</span>
+                        <span>RWD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car Card 2 -->
+            <div class="card">
+                <img src="https://unsplash.com" alt="Mercedes" class="card-img">
+                <div class="card-body">
+                    <h3 class="card-title">Mercedes AMG GT</h3>
+                    <div class="card-price">$95,500</div>
+                    <div class="card-specs">
+                        <span>4.0L V8 BiTurbo</span>
+                        <span>Automatic</span>
+                        <span>AWD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car Card 3 -->
+            <div class="card">
+                <img src="https://unsplash.com" alt="Porsche" class="card-img">
+                <div class="card-body">
+                    <h3 class="card-title">Porsche 911 Carrera</h3>
+                    <div class="card-price">$106,000</div>
+                    <div class="card-specs">
+                        <span>3.0L Flat-6</span>
+                        <span>PDK (Auto)</span>
+                        <span>RWD</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" style="background-color: #1c1cdd;">
+        <h2 class="section-title">Inquire Now</h2>
+        <div class="contact-container">
+            <form id="carForm" onsubmit="handleFormSubmit(event)">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email Address" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Which car are you interested in?" required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Submit Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 DriveXotic Dealership. Built with HTML & CSS.</p>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            alert(`Thank you, ${name}! Your inquiry has been sent. Our team will contact you shortly.`);
+            document.getElementById('carForm').reset();
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+
+
+
+
+
+
+
+
+
+</body>
+</html>
